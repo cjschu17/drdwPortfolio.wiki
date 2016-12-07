@@ -150,4 +150,5 @@ In the scholia there are:
 - interior scholia: 819 (10.3%)
 - interlinear scholia: 2067 (26.0%)
 - exterior scholia: 233 (2.9%)
+
 In total there are 7938 scholia (this data excluded any msALater scholia).
