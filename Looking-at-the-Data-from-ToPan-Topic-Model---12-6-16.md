@@ -141,3 +141,13 @@ First most strongly correlated scholion in each topic is from the main scholia. 
 - Interior: 7 (11.5%)
 - Interlinear: 12 (19.7%)
 - Exterior: 0 
+
+Just for a reference sake, here is the breakdown of scholia as they occur in the Venetus A. Largely, it should be unsurprising that main scholia seem to predominate the various topics. Thus the topics, like 6, 7, and 8, where it is not the most dominate topic are of definite interest!
+
+In the scholia there are:
+main scholia: 3597 (45.3%)
+intermarginal scholia: 1219 (15.4%)
+interior scholia: 819 (10.3%)
+interlinear scholia: 2067 (26.0%)
+exterior scholia: 233 (2.9%)
+In total there are 7938 scholia (this data excluded any msALater scholia).
