@@ -20,6 +20,24 @@ For the purposes of this analysis, we only looked at the scholia which had a str
 - Topic 14: 64
 - Topic 15: 61
 
+##Topics with human-readable labels based on the top 25 most significant words per topic, with a λ=0.6
+
+- Topic 1: ὀξύνω τόνος βαρύνω περισπάω λήγω φυλάσσω συλλαβή ἀσκαλωνίτης  (Grammar, specifically accent)
+- Topic 2: ζεύς πόλις παῖς θυγάτηρ μήτηρ πατήρ ποσειδῶν ἀπόλλων γεννάω ὑίος (Gods and familial relationships)
+- Topic 3: πρότερος δεύτερος ὔστερος πρῶτος θεάω ἀχιλλεύς φοῖνιξ αἴας πόλεμος τιμέω (Heroes, war, honor, and order- almost junk). When λ = 0.4 however we get more focus on similarity and difference and less on the heroes. Overall we would say this is a topic on confrontation (war, opposition, etc.)
+- Topic 4: διασταλτέον βραχύς λόγος στικτέον ἑξῆς στίχος συνάπτω τέλειος συναπτέον στίζω (Grammar, spec. punctutation)  
+- Topic 5: δέω and ψυχάζω are definitely words that should not be as significant as they are, but seem to parses from δέ and ψυχή, respectively. So this category is most likely junk, having been skewed by δέ/δέω, but even still words like οἰκεῖος ψυχή ἐσθίω ἔδω ὕλη πίνω τροφή are all things that are necessary for human life? So... if forced to give a label, Human necessities   
+- Topic 6:(at λ = 0.4) ζηνόδοτος γράφος γράφω ἀθετέω ἑλένη ἀλέξανδρος (Alexandria?) ἀριστοφάνης στίχος ἀστερίσκος βάρβαρος φανερός τρεῖς (So, aside from Helen and Paris, this is very clearly an editor's topic, sans Aristarchus)
+- Topic 7: ναῦς πάτροκλος ἕκτωρ εὐριπίδης φρυγία πύργος σαρπηδών (kind of a junk topic, hero's names, ships and their many possible parses, overall this is dataset skewed by the complexity of the word ναῦς) 
+- Topic 8: ἀρίσταρχος χωρίς πλείων διχῶς γράφω ἀριστοφάνης δίδυμος ἄλλος ζηνόδοτος ὑπόμνημα ἀριστάρχειος (Clear editor's topic, specifically focusing on Aristarchus and how he differs from the rest)
+- Topic 9: ὅμηρος χράω νέος νεώτερος ἄρης φόβος φυγή ἀνδρεῖος θῆλυς ποιητής (What it means to be Homeric, but not the clearest)
+- Topic 10: ταχύς ἴδη ἡμέρα ὁδός κύων ἄνεμος χρόνος λευκός κόμη (Fast things and time? Definitely being skewed by the different parses of ἴδη 
+- Topic 11: ψιλόω δασύνω ψιλός ἵστημι ἴσος ποταμός μέλλω ὕπνος  (based on the first 10 or so words, this topic appears to be about grammar, specifically breathing marks. As it goes on, it becomes a little less clear.)
+- Topic 12: πεδίον μάχη θεῖος μέσος τεῖχος ὀδύσσειος τόπος  θώραξ πίπτω τόξον (This seems to be an only sort of clear battle topic, with the exception of the Odyssey, with more emphasis on location of battle)
+- Topic 13: βοῦς βοάω ἀσπις περικεφαλαία καρδία χάλκεος πληγή λαμπρός νεφέλη πλήσσω (This seems to be another battle topic, this one a bit clearer, with more focus on armor and phyiscal combat, except it is skewed by the many ways to parse βοῦς/βοή 
+- Topic 14: γαῖα ἴλιος πῦρ οὐρανος πυρός λίθος ὄλυμπος ἀήρ νέφος δεσμός (Overall this seems to be an element topic, with the exception Ilium ,so perhaps this is the backdrop of the Iliad. The words become less clear towards the bottom) 
+- Topic 15: κύριος πρόθεσις ἐπίθετος νεκρός πείθω ὁρμάω (The first words hint at a formula of discussing name and epithets and various syntactical arrangement. After ten words though, it gets a little odd, seems to be skewed by how ὁμοῦ ὅμως  are parsed
+
 First most strongly correlated scholion in each topic is from the main scholia. Now for a breakdown:
 
 ###Topic 1
